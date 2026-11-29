@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Activity, Radio, Satellite, Orbit, Play, Square, Volume2, VolumeX, BookOpen, FileText } from "lucide-react";
+import { Radio, Satellite, Orbit, Play, Square, Volume2, VolumeX, BookOpen, FileText } from "lucide-react";
+import logoMark from "@/assets/logo-mark.png";
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -30,7 +31,7 @@ export function Header({ crew, onCrew, scenario, onScenario, env, onEnv, live, o
     <header className="glass p-4 md:p-5 space-y-4">
       <div className="flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
         <div className="flex min-w-0 items-center gap-3">
-          <div className="grid size-10 shrink-0 place-items-center rounded-lg border border-primary/40 bg-primary/10"><Activity className="size-5 text-primary" /></div>
+          <img src={logoMark} alt="ASTRA-MED logo" width={40} height={40} className="size-10 shrink-0 rounded-lg border border-primary/40" />
           <div className="min-w-0">
             <h1 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight">ASTRA-MED <span className="text-primary">//</span> <span className="block sm:inline text-muted-foreground font-normal text-sm sm:text-lg md:text-xl">Deep Space Crew Health Telemetry</span></h1>
             <p className="readout text-xs text-muted-foreground">MET: <span className="text-foreground">Day 142 | {met} UTC</span></p>

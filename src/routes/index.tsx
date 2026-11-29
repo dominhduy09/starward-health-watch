@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Camera, FileUp, HeartPulse, Rocket, ShieldAlert, Users } from "lucide-react";
+import logoMark from "@/assets/logo-mark.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
@@ -24,6 +25,7 @@ function Landing() {
     <div className="min-h-screen space-bg">
       <main className="mx-auto max-w-5xl space-y-8 p-4 py-12 md:p-10">
         <div className="space-y-4">
+          <img src={logoMark} alt="ASTRA-MED logo" width={56} height={56} className="size-14 rounded-xl border border-primary/30" />
           <p className="readout text-xs text-primary">ASTRA-MED · SPACE MEDICINE FOR EVERYONE</p>
           <h1 className="text-3xl font-semibold md:text-5xl">Astronauts are far from a doctor.<br />Sometimes, so are you.</h1>
           <p className="max-w-2xl text-muted-foreground">Track your vital signs, see trends, get early warnings when something looks off, and let someone you trust keep an eye on you.</p>
